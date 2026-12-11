@@ -17,4 +17,4 @@ Next time, just run `run.bat` again; it starts in seconds.
 
 ## Tech
 Python, Streamlit, Google Gemini, pypdf
-Live Link:https://rohith-ai-resume-analyser-ikewbdzguz.streamlit.app/
+
