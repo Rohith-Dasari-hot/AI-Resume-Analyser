@@ -1,4 +1,5 @@
 streamlit
-google-genai
 pypdf
+scikit-learn
+google-genai
 python-dotenv

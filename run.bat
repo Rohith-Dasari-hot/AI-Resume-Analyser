@@ -19,21 +19,7 @@ echo [2/4] Installing packages (first time takes 1-3 minutes)...
 venv\Scripts\python.exe -m pip install --disable-pip-version-check -q -r requirements.txt
 if errorlevel 1 goto fail
 
-echo [3/4] Checking API key...
-if not exist .env goto askkey
-findstr /C:"paste_your_key_here" .env >nul
-if errorlevel 1 goto haskey
-
-:askkey
-echo.
-echo   Get a free key at: https://aistudio.google.com/apikey
-set /p KEY=  Paste your Gemini API key here and press Enter: 
-if "%KEY%"=="" goto askkey
->.env echo GEMINI_API_KEY=%KEY%
->>.env echo GEMINI_MODEL=gemini-2.5-flash
-echo   Key saved to .env
-
-:haskey
+echo [3/4] Preparing local Streamlit settings...
 if not exist "%USERPROFILE%\.streamlit" mkdir "%USERPROFILE%\.streamlit"
 if not exist "%USERPROFILE%\.streamlit\credentials.toml" (
   >"%USERPROFILE%\.streamlit\credentials.toml" echo [general]

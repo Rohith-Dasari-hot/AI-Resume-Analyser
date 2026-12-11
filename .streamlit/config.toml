@@ -1,2 +1,42 @@
 [browser]
 gatherUsageStats = false
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["36px", "30px", "24px", "20px", "16px", "14px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+paddingTop = "2rem"
+paddingBottom = "2rem"
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#2563EB"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#2563EB"
+borderColor = "#CBD5E1"
+greenColor = "#16A34A"
+orangeColor = "#EA580C"
+redColor = "#DC2626"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+
+[theme.dark]
+primaryColor = "#60A5FA"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#F8FAFC"
+linkColor = "#93C5FD"
+borderColor = "#334155"
+greenColor = "#4ADE80"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
