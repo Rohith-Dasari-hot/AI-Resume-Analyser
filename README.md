@@ -33,9 +33,6 @@ Gemini is optional. Add `GEMINI_API_KEY` and optionally `GEMINI_MODEL` to `.env`
 
 Live Link:https://ai-resume-analyser-e4tx8hnpm89cj2uuo87sgo.streamlit.app/
 
-   ```toml
-   GEMINI_API_KEY = "your-new-key"
-   GEMINI_MODEL = "gemini-2.5-flash"
-   ```
+
 
 5. Save the settings and restart the app. Never commit API keys or resume files to the repository.
