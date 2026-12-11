@@ -31,6 +31,8 @@ Gemini is optional. Add `GEMINI_API_KEY` and optionally `GEMINI_MODEL` to `.env`
 3. Deploy. Cloud installs the app dependencies from `requirements.txt`; local resume analysis works without Gemini credentials.
 4. To enable Gemini, open the deployed app's settings and add secrets in TOML format:
 
+Live Link:https://ai-resume-analyser-e4tx8hnpm89cj2uuo87sgo.streamlit.app/
+
    ```toml
    GEMINI_API_KEY = "your-new-key"
    GEMINI_MODEL = "gemini-2.5-flash"
